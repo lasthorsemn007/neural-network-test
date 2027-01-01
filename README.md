@@ -1,5 +1,7 @@
 # Neural network test
 
+**Try it: [neural-network-test.streamlit.app](https://neural-network-test.streamlit.app)**
+
 Draw a digit and watch a neural network read it. The network turns slowly in 3D, and the signal lights up green on its way from your drawing to the answer.
 
 - **Network:** 784 pixels, 256 ReLU neurons, 10 softmax outputs. Forward pass, backpropagation and the Adam optimizer are written from scratch in NumPy, in [train.py](train.py).
